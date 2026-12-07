@@ -113,7 +113,7 @@ These can either be provided by the user or, if preferred, we can supply them. I
 
 To start using LoRaWAN with Sage, follow these steps:
 
-1. Send us your device’s details, DevEUI(s), and possibly App Key(s). We’ll add it to the corresponding network servers.
+1. Send us your device’s details, DevEUI(s), and possibly App Key(s) to [support@sagecontinuum.org](mailto:support@sagecontinuum.org). We’ll add it to the corresponding network servers.
 1. We’ll send back the App Key(s).
 1. Program your device with the App Key(s).
 1. You are ready to join!
